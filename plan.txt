@@ -1,0 +1,28 @@
+
+
+high level architecture of the pipeline:- the pipeline acts as an email writing and responding assistant. 
+tasks:-when I get an email, the model is going to let me know that I received an email and show me the email. then after it reads the email, 
+it is going to ask me for what to do for the email: to respond, to put an event in my calender, or just to ignore it. if I choose write back, then 
+it will ask me for what to include in the email. if I describe what I am thinking of writing an email about, it will write the email by 
+and will show me for feedback. so in both cases, the model should ask for a feedback before it does any of the tasks. this is for responding for 
+emails. for writing emails, the pipeline should prompt me the email account, the subject i want to address in the email, and if there is any file 
+i want to attach in the email. This is just like email except that it is smart and it is the pipeline that writes the email after it took a subject
+from me.
+
+
+I have theree agents:- 
+    the email reading agent:- this agent will wait for emails I receive, will let me know when I get one.
+    the email writing agent:- will receive ideas on what to write about and write a draft and show me for feedback 
+    the calender accessing agent:- will take the day, time, and minute and create a calender object in my calender and give me a confirmation 
+    the orchestrator agent:- will orchestrate everything together for a seamless integration 
+
+
+
+THE PURPOSE OF THIS PROJECT:
+    LEARNING INDUSTRY LEVEL FRAMEWORKS SPECIALLY LANGGRAPH(LANGGRAPH-SWARM-PY) AND HOW IT CAN BE LEVERAGED TO BUILD MULTI AGENT SYSTEMS 
+    LEARNING HOW TO ACTUALLY DEPLOY AND MONITOR MULTI AGENT APPLICATIONS
+    LEARNING HOW TO BUILD AN APP THAT CAN BE USED BY ACTUAL USERS 
+    '
+    '
+    '
+    '
